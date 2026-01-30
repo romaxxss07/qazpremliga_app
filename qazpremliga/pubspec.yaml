@@ -1,0 +1,37 @@
+name: qazpremliga
+description: "A new Flutter project for Kazakhstan Premier League."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Библиотека для связи с твоим JS-сервером
+  http: ^1.1.0
+
+  # Локализация (перевод на каз/рус)
+  easy_localization: ^3.0.5
+
+  # Иконки
+  cupertino_icons: ^1.0.6
+
+  # Управление состоянием (если используешь в проекте)
+  provider: ^6.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Проверь, чтобы эти папки реально существовали в твоем проекте!
+  assets:
+    - assets/translations/
+    - assets/images/
